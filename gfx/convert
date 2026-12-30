@@ -1,0 +1,121 @@
+echo Converting graphics
+echo ...xbm
+
+giftoppm author.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  author.xbm
+
+giftoppm block.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  block.xbm
+
+giftoppm bomb.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  bomb.xbm
+
+giftoppm brick.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  brick.xbm
+
+giftoppm diamond.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  diamond.xbm
+
+giftoppm disc.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  disc.xbm
+
+giftoppm dot.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  dot.xbm
+
+giftoppm explode0.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm > explode0.xbm
+
+giftoppm explode1.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm > explode1.xbm
+
+giftoppm explode2.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm > explode2.xbm
+
+giftoppm explode3.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm > explode3.xbm
+
+giftoppm face.gif | ppmtopgm | pgmtopbm -fs -value 0.5 \
+	 | pnminvert | pbmtoxbm >  face.xbm
+
+giftoppm fuji.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  fuji.xbm
+
+giftoppm happy.gif | ppmtopgm | pgmtopbm -fs -value 0.5 \
+	 | pnminvert | pbmtoxbm >  happy.xbm
+
+giftoppm sad.gif | ppmtopgm | pgmtopbm -fs -value 0.5 \
+	 | pnminvert | pbmtoxbm >  sad.xbm
+
+giftoppm star.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  star.xbm
+
+giftoppm stopwatch.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  stopwatch.xbm
+
+giftoppm title.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  title.xbm
+
+giftoppm triangle.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  triangle.xbm
+
+giftoppm warning.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  warning.xbm
+
+giftoppm wildcard.gif | ppmtopgm | pgmtopbm -fs -value 0.2 \
+	 | pnminvert | pbmtoxbm >  wildcard.xbm
+
+giftoppm win1.gif | ppmtopgm | pgmtopbm -fs -value 0.5 \
+	 | pnminvert | pbmtoxbm >  win1.xbm
+
+giftoppm win2.gif | ppmtopgm | pgmtopbm -fs -value 0.5 \
+	 | pnminvert | pbmtoxbm >  win2.xbm
+
+#echo ...xpm
+
+#giftoppm author.gif | ppmtoxpm >  author.xpm
+
+#giftoppm block.gif | ppmtoxpm >  block.xpm
+
+#giftoppm bomb.gif  | ppmtoxpm >  bomb.xpm
+
+#giftoppm brick.gif  | ppmtoxpm >  brick.xpm
+
+#giftoppm diamond.gif | ppmtoxpm >  diamond.xpm
+
+#giftoppm disc.gif | ppmtoxpm >  disc.xpm
+
+#giftoppm dot.gif  | ppmtoxpm >  dot.xpm
+
+#giftoppm explode0.gif | ppmtoxpm > explode0.xpm
+
+#giftoppm explode1.gif | ppmtoxpm > explode1.xpm
+
+#giftoppm explode2.gif | ppmtoxpm > explode2.xpm
+
+#giftoppm explode3.gif | ppmtoxpm > explode3.xpm
+
+#giftoppm face.gif   | ppmtoxpm >  face.xpm
+
+#giftoppm fuji.gif   | ppmtoxpm >  fuji.xpm
+
+#giftoppm happy.gif  | ppmtoxpm >  happy.xpm
+
+#giftoppm sad.gif  | ppmtoxpm >  sad.xpm
+
+#giftoppm star.gif   | ppmtoxpm >  star.xpm
+
+#giftoppm stopwatch.gif | ppmtoxpm >  stopwatch.xpm
+
+#giftoppm title.gif   | ppmtoxpm >  title.xpm
+
+#giftoppm triangle.gif  | ppmtoxpm >  triangle.xpm
+
+#giftoppm warning.gif   | ppmtoxpm >  warning.xpm
+
+#giftoppm wildcard.gif  | ppmtoxpm >  wildcard.xpm
+
+#giftoppm win1.gif  | ppmtoxpm >  win1.xpm
+
+#giftoppm win2.gif  | ppmtoxpm >  win2.xpm
+
+echo Done
